@@ -1,0 +1,101 @@
+ .container {
+    width: 450px;
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    padding: 40px;
+    border-radius: 40px;
+ }
+
+ .container h1 {
+    text-align: center;
+    font-size: 30px;
+    color:rgb(88, 168, 168);
+ }
+
+.container .input-group {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px auto;
+}
+
+.input-group .icon {
+  position: absolute;
+  left: 15px; /* ícone à esquerda */
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: gray;
+}
+
+.input-group input {
+    width: 100%;
+    height: 90%;
+    background-color: transparent;
+    outline: none;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 25px;
+    font-size: 20px;
+    color: gray;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    text-align: center;    
+}
+
+.container .recall-forget {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14.5px;
+    margin: -15px 0 15px;
+}
+
+.recall-forget label {
+    color: rgb(206, 206, 206);
+}
+
+.recall-forget input {
+    margin-right: 5px;
+}
+
+.recall-forget a{
+    color: rgb(122, 120, 120);
+    text-decoration: none;
+}
+
+.recall-forget a:hover {
+    text-decoration: underline;
+}
+
+.container button {
+    width: 100%;
+    height: 50px;
+    background-color: rgb(88, 168, 168);
+    border: none;
+    outline: none;
+    border-radius: 25px;
+    color: white;
+    font-size: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    font-weight: 600;
+    text-shadow: none;
+}
+
+.container .singup-link {
+    font-size: 15px;
+    text-align: center;
+}
+
+.singup-link p a {
+    color: rgb(122, 120, 120);
+    text-decoration: none;
+}
+
+.singup-link p a:hover {
+    text-decoration: underline;
+}
+
+.singup-link p {
+    color: rgb(206, 206, 206);
+}
